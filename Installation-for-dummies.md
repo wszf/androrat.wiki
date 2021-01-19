@@ -1,0 +1,3 @@
+At the main page click copy/clone and click download as ZIP next you will need an ZIP extractor such as **Winzip | WinRar| 7zip | Or Other**
+After you have done that go to **https://developer.android.com/studio** to download Android Studio and SDK which are needed to compile the APK.
+After which you will also need Java I suggest Installing from oracle. (I will write how to run and use AndroRat Soon)
